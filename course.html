@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name = "viewport" content="width=device-width, initial-scale=1.0">
+    <title> GreenCode Institute Website Design </title>
+    <link rel="stylesheet" href="style.css">
+    <link <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<section class = "sub-header">
+
+    <nav>
+        <a href = "index.html"><img src = "images/logo.png"></a>
+        <div class = "nav-links" id = "navLinks">
+            <i class="fa fa-times" onclick = "hideMenu()"></i>
+            <ul>
+                <li><a href = "index.html"> HOME </a></li>
+                <li><a href = "course.html"> COURSES </a></li>
+                <li><a href = "about.html"> ABOUT </a></li>
+                <li><a href = "contact.html"> CONTACT </a></li>
+            </ul>
+        </div>
+        <i class="fa fa-bars" onclick = "showMenu()"></i>
+    </nav>
+<h1> Our courses </h1>
+ </section> 
+
+<!-- Our courses -->
+ <section class = "course">
+
+    <h1> Courses We Offer </h1>
+    <P> course descriptions </P>
+
+    <div class = "row"> 
+
+        <div class = "course-col"> 
+            <h3> Sustainable Web Development </h3>
+            <p> Level: Intermediate<br>
+                Duration: 8 weeks<br>
+                Format: On-campus + hands-on projects<br>
+                Focus: Eco-friendly coding & lightweight web design</p>
+        </div>
+
+        <div class = "course-col"> 
+            <h3> Environmental Data Analytics </h3>
+            <p> Level: Intermediate<br>
+                Duration: 10 weeks<br>
+                Format: On-campus workshops<br>
+                Focus: Intro to Python, climate data analysis</p>
+        </div>
+
+        <div class = "course-col"> 
+            <h3> Eco-Friendly UI/UX Basics </h3>
+            <p> Level: Intermediate<br>
+                Duration: 6 weeks<br>
+                Format: Studio-based learning<br>
+                Focus: Minimal, energy-efficient interface desig</p>
+        </div>
+    </div>
+
+    <div class = "row"> 
+
+        <div class = "course-col"> 
+            <h3> BSc in Sustainable Software Engineering </h3>
+            <p> Level: Degree Program<br>
+                Duration: 3 years<br>
+                Format: Full-time, on-campus<br>
+                Focus: Efficient algorithms, green computing, system design</p>
+        </div>
+
+        <div class = "course-col"> 
+            <h3> BSc in Environmental Data Science </h3>
+            <p> Level: Degree Program<br>
+                Duration: 3 years<br>
+                Format: Full-time, on-campus<br>
+                Focus: Data analysis, machine learning, climate modeling</p>
+        </div>
+
+        <div class = "course-col"> 
+            <h3> BSc in Renewable Technology & Computing </h3>
+            <p>Level: Degree Program<br>
+                Duration: 4 years<br>
+                Format: Full-time, labs + field projects<br>
+                Focus: Renewable energy systems, sustainable hardware, IoT</p>
+            
+            
+        </div>
+    </div>
+
+    <div class = "row"> 
+
+        <div class = "course-col"> 
+            <h3> MSc in Green Cloud Computing</h3>
+            <p> Level: Post-Graduate<br>
+                Duration: 1.5 years<br>
+                Format: Research + advanced coursework<br>
+                Focus: Data center efficiency, cloud optimization</p>
+        </div>
+
+        <div class = "course-col"> 
+            <h3> MSc in Ethical AI for Climate Modeling </h3>
+            <p> Level: Post-Graduate<br>
+                Duration: 2 years<br>
+                Format: Research projects & seminars<br>
+                Focus: AI ethics, climate prediction, bias reduction</p>
+        </div>
+
+        <div class = "course-col"> 
+            <h3> Post-Graduate Diploma in Sustainable Digital Design </h3>
+            <p> Level: Post-Graduate Diploma<br>
+                Duration: 1 year<br>
+                Format: Design labs & portfolio work<br>
+                Focus: Low-energy UI, accessibility, minimal design</p>
+        </div>
+    </div>
+
+</section> 
+
+
+<!-- Footer -->
+ <section class = "footer">
+    <h4> About Us </h4>
+    <p> GreenCode Institute is a leading online platform for eco-friendly technology education. </p>
+    <div class = "icons">
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-linkedin-in"></i>
+    </div>
+    <p> by Tsadena Abraha </p>
+ </section>
+
+<!-- JavaScript for Toggle Menu -->
+<script>
+    var navLinks = document.getElementById("navLinks");
+    function showMenu(){
+        navLinks.style.right = "0";
+    }
+    function hideMenu(){
+        navLinks.style.right = "-200px";
+    }
+
+</script>
+
+</body>
+
+</html>
